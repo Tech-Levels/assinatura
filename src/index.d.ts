@@ -9,9 +9,9 @@ export interface TagProps {
   cor?: string;
   /** Cor da tag no hover (texto e logo). Padrão: #fff. Também via variável CSS --tag-cor-hover. */
   corHover?: string;
-  /** Fixa uma cor própria para o logo, que então não muda no hover. Padrão: acompanha o texto. */
+  /** Cor do logo (fixa, não muda no hover). Padrão: azul da marca #0778E8. Também via variável CSS --tag-cor-logo. */
   corLogo?: string;
-  /** Logo sempre na cor do texto, mesmo com corLogo. */
+  /** Logo na mesma cor do texto (muda junto no hover), mesmo com corLogo. */
   monocromatico?: boolean;
   /** Altura do logo em px. Padrão: 16. */
   alturaLogo?: number;
