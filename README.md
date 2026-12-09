@@ -1,5 +1,4 @@
-# @tech-levels/assinatura
-
+# @tech-levels/tag
 Assinatura de rodapé dos sites da Tech LEVELS: "Desenvolvido por [logo] Tech LEVELS" (ou Rodrigo Formigon). Componente React sem dependências, funciona em Server Component do Next.js (React 19).
 
 Padrão: Satoshi 14px Bold, gap de 8px entre texto, logo e nome. A cor do texto vem do footer; o logo usa a cor da marca. Acessível: link em nova aba com "(abre em nova aba)" para leitor de tela e área de toque de 44px.
