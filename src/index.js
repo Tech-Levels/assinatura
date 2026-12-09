@@ -27,8 +27,9 @@ const SR_ONLY = {
 
 /**
  * Tag de rodapé (assinatura): "Desenvolvido por [logo] Tech LEVELS".
- * Satoshi 14px Bold, gap de 8px. Cinza parado e branco no hover (configurável
- * por site); no hover só o logo e o nome sobem, o texto "Desenvolvido por" fica.
+ * Satoshi 14px Bold, gap de 8px. Logo no azul da marca; texto cinza parado e
+ * branco no hover (cores configuráveis por site só quando o footer exigir, por
+ * falta de contraste). No hover só o logo e o nome sobem; "Desenvolvido por" fica.
  */
 export function Tag({
   texto = "Desenvolvido por",
@@ -43,8 +44,11 @@ export function Tag({
   style,
 }) {
   const m = marcas["tech-levels"];
-  // Logo acompanha a cor do texto (cinza -> branco). corLogo fixa uma cor própria.
-  const logo = monocromatico ? "currentColor" : corLogo ?? "currentColor";
+  // Logo no azul padrão da marca (fixo, não muda no hover). Troque por site com a
+  // prop corLogo ou a variável CSS --tag-cor-logo; monocromatico segue o texto.
+  const logo = monocromatico
+    ? "currentColor"
+    : corLogo ?? `var(--tag-cor-logo, ${m.cor})`;
   const vars = {};
   if (cor) vars["--tag-cor"] = cor;
   if (corHover) vars["--tag-cor-hover"] = corHover;

@@ -20,7 +20,7 @@ function svg(viewBox, paths, color, height, evenodd) {
       style: { display: "block", flexShrink: 0 },
     },
     paths.map((d, i) =>
-      h("path", evenodd ? { key: i, d, fill: color, fillRule: "evenodd", clipRule: "evenodd" } : { key: i, d, fill: color })
+      h("path", evenodd ? { key: i, d, fill: color, style: { fill: color }, fillRule: "evenodd", clipRule: "evenodd" } : { key: i, d, fill: color, style: { fill: color } })
     )
   );
 }
