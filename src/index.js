@@ -16,10 +16,10 @@ const SR_ONLY = {
 };
 
 /**
- * Assinatura de rodapé: "Desenvolvido por [logo] Tech LEVELS".
+ * Tag de rodapé (assinatura): "Desenvolvido por [logo] Tech LEVELS".
  * Satoshi 14px Bold, gap de 8px. Herda a cor do texto do footer.
  */
-export function Assinatura({
+export function Tag({
   marca = "tech-levels",
   texto = "Desenvolvido por",
   href,
@@ -39,7 +39,7 @@ export function Assinatura({
       target: "_blank",
       rel: "noopener noreferrer",
       className,
-      "data-assinatura": marca,
+      "data-tag": marca,
       style: {
         display: "inline-flex",
         alignItems: "center",
@@ -62,11 +62,11 @@ export function Assinatura({
       "span",
       { style: { display: "inline-flex", alignItems: "center", gap: 8 } },
       m.logo(cor, alturaLogo),
-      h("span", { "data-assinatura-nome": "" }, m.nome)
+      h("span", { "data-tag-nome": "" }, m.nome)
     ),
     h("span", { style: SR_ONLY }, "(abre em nova aba)")
   );
 }
 
 export { marcas };
-export default Assinatura;
+export default Tag;

@@ -1,10 +1,10 @@
 import type { CSSProperties, ReactElement } from "react";
 
-export type MarcaAssinatura = "rodrigo" | "tech-levels";
+export type MarcaTag = "rodrigo" | "tech-levels";
 
-export interface AssinaturaProps {
-  /** Qual assinatura mostrar. Padrão: "tech-levels". */
-  marca?: MarcaAssinatura;
+export interface TagProps {
+  /** Qual marca mostrar. Padrão: "tech-levels". */
+  marca?: MarcaTag;
   /** Texto antes do logo. Padrão: "Desenvolvido por". */
   texto?: string;
   /** Link de destino. Padrão: site da marca. */
@@ -21,6 +21,6 @@ export interface AssinaturaProps {
   style?: CSSProperties;
 }
 
-export declare function Assinatura(props: AssinaturaProps): ReactElement;
-export declare const marcas: Record<MarcaAssinatura, { nome: string; url: string; cor: string }>;
-export default Assinatura;
+export declare function Tag(props: TagProps): ReactElement;
+export declare const marcas: Record<MarcaTag, { nome: string; url: string; cor: string }>;
+export default Tag;
