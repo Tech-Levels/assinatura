@@ -1,6 +1,6 @@
 {
   "name": "@tech-levels/assinatura",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Assinatura de rodapé (Desenvolvido por Tech LEVELS / Rodrigo Formigon) para sites de clientes em React/Next.js.",
   "type": "module",
   "main": "./src/index.js",
