@@ -3,6 +3,18 @@ import { marcas } from "./marcas.js";
 
 const FONTE_URL = "https://api.fontshare.com/v2/css?f[]=satoshi@700&display=swap";
 
+const SR_ONLY = {
+  position: "absolute",
+  width: 1,
+  height: 1,
+  padding: 0,
+  margin: -1,
+  overflow: "hidden",
+  clip: "rect(0, 0, 0, 0)",
+  whiteSpace: "nowrap",
+  border: 0,
+};
+
 /**
  * Assinatura de rodapé: "Desenvolvido por [logo] Tech LEVELS".
  * Satoshi 14px Bold, gap de 8px. Herda a cor do texto do footer.
@@ -25,7 +37,7 @@ export function Assinatura({
     {
       href: href ?? m.url,
       target: "_blank",
-      rel: "noopener",
+      rel: "noopener noreferrer",
       className,
       "data-assinatura": marca,
       style: {
@@ -37,6 +49,7 @@ export function Assinatura({
         fontSize: 14,
         fontWeight: 700,
         lineHeight: 1,
+        minHeight: 44,
         color: "inherit",
         textDecoration: "none",
         ...style,
@@ -50,7 +63,8 @@ export function Assinatura({
       { style: { display: "inline-flex", alignItems: "center", gap: 8 } },
       m.logo(cor, alturaLogo),
       h("span", { "data-assinatura-nome": "" }, m.nome)
-    )
+    ),
+    h("span", { style: SR_ONLY }, "(abre em nova aba)")
   );
 }
 
